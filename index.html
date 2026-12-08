@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CodeSlot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>CodeSlot</h1>
+    <p>See the Weekly Programming 2026 schedule, reserve your slot, and read announcements.</p>
+    <a href="#schedule">Schedule</a>
+    <a href="#register">Register</a>
+    <a href="#announcements">Announcements</a>
+  </header>
+
+  <main>
+
+    <section id="schedule">
+      <h2>Schedule and open slots</h2>
+      <button id="tab0" class="tab active" onclick="chooseSubject(0)">Web Development</button>
+      <button id="tab1" class="tab" onclick="chooseSubject(1)">C Language</button>
+      <button id="tab2" class="tab" onclick="chooseSubject(2)">Java</button>
+
+      <table>
+          <tr>
+            <th>Day</th>
+            <th>Dates</th>
+            <th>Time</th>
+            <th>Room</th>
+            <th>Seats left</th>
+          </tr>
+        <tbody id="schedule-body"></tbody>
+      </table>
+    </section>
+
+ 
+    <section id="register">
+      <h2>Reserve a slot</h2>
+      <form id="reg-form">
+        <label>Full name</label>
+        <input type="text" id="name" required>
+
+        <label>Student ID</label>
+        <input type="text" id="sid" required>
+
+        <label>Subject</label>
+        <select id="subject">
+          <option value="0">Web Development (1st year)</option>
+          <option value="1">C Language (1st year)</option>
+          <option value="2">Java (2nd year)</option>
+        </select>
+
+        <label>Slot</label>
+        <select id="slot"></select>
+
+        <button type="submit" class="submit">Reserve my slot</button>
+        <p id="message"></p>
+      </form>
+    </section>
+
+    <section id="announcements">
+      <h2>Announcements</h2>
+      <div id="news-list"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>CodeSlot 2026 - Weekly Programming sessions</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

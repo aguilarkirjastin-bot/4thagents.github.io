@@ -1,0 +1,131 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #faf7ff;
+  color: #222222;
+}
+
+header {
+  background-color: #2a1250;
+  color: white;
+  padding: 30px 20px;
+}
+
+header h1 {
+  color: #f5b82e;
+  margin: 0;
+}
+
+header a {
+  color: white;
+  margin-right: 15px;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+h2 {
+  color: #2a1250;
+  border-left: 6px solid #f5b82e;
+  padding-left: 10px;
+}
+
+.tab {
+  padding: 10px 15px;
+  border: 2px solid #6b3fa0;
+  background-color: white;
+  color: #6b3fa0;
+  cursor: pointer;
+}
+
+.active {
+  background-color: #6b3fa0;
+  color: white;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  margin-top: 15px;
+}
+
+th {
+  background-color: #2a1250;
+  color: white;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #dddddd;
+}
+
+.open {
+  color: green;
+  font-weight: bold;
+}
+
+.full {
+  color: red;
+  font-weight: bold;
+}
+
+form {
+  background-color: white;
+  border: 2px solid #6b3fa0;
+  padding: 20px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  box-sizing: border-box;
+}
+
+.submit {
+  margin-top: 15px;
+  padding: 12px;
+  width: 100%;
+  background-color: #f5b82e;
+  color: #2a1250;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+#message {
+  font-weight: bold;
+}
+
+.good {
+  color: green;
+}
+
+.bad {
+  color: red;
+}
+
+.news {
+  background-color: white;
+  border-left: 6px solid #6b3fa0;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+footer {
+  background-color: #2a1250;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
